@@ -2,15 +2,17 @@ using System;
 
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
         Console.WriteLine("hello everyone");
+        greetBlack();
+        greetWhite();
     }
-    static void greetWhite(string[] args)
+    static void greetWhite()
     {
         Console.WriteLine("hello white");
     }
-    static void greetBlack(string[] args)
+    static void greetBlack()
     {
         Console.WriteLine("hello black");
     }
