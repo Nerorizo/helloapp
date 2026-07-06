@@ -10,4 +10,8 @@ class Program
     {
         Console.WriteLine("hello white");
     }
+    static void greetBlack(string[] args)
+    {
+        Console.WriteLine("hello black");
+    }
 }
